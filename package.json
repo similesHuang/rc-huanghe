@@ -1,0 +1,21 @@
+{
+  "name": "notification-gateway-mvp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "mock-vendor": "tsx src/mock-vendor/server.ts",
+    "gateway": "tsx src/gateway/server.ts",
+    "demo": "tsx src/demo.ts",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "fastify": "4.28.1"
+  },
+  "devDependencies": {
+    "@types/node": "20.14.9",
+    "tsx": "4.16.2",
+    "typescript": "5.5.3",
+    "vitest": "1.6.0"
+  }
+}
